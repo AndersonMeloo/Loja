@@ -1,0 +1,47 @@
+npm uninstall tailwindcss
+
+npm i tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+
+globals.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities
+
+tailwind.config.ts
+import type { Config } from "tailwindcss";
+
+tailwind.config.ts
+import type { Config } from "tailwindcss";
+
+export default {
+  content: [
+    './src/pages/**/*.{js,jsx,tsx,mdx}',
+    './src/components/**/*.{js,jsx,tsx,mdx}',
+    './src/app/**/*.{js,jsx,tsx,mdx}',
+  ],
+
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+} satisfies Config
+
+postcss.config.mjs
+const config = {
+  plugins: ["@tailwindcss/postcss"],
+};
+
+export default config;
+
+
+postcss.config.js
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+
+npm install postcss tailwindcss autoprefixer
+
